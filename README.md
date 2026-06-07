@@ -66,10 +66,13 @@ Cocok digunakan sebagai tampilan utama halaman profil.
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
+
 ---
+
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Azaelve&theme=react-dark&hide_border=true" width="100%" alt="Contribution Graph" />
 </p>
+
 ---
 
 <p align="center">
