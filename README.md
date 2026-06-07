@@ -32,12 +32,12 @@ Cocok digunakan sebagai tampilan utama halaman profil.
 ## 📊 Statistik GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?azaelve=azaelve&show_icons=true&theme=radical" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=username&theme=radical" alt="GitHub Streak" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?Azaelve=Azaelve&show_icons=true&theme=radical" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Azaelve&theme=radical" alt="GitHub Streak" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?azaelve=azaelve&layout=compact&theme=radical" alt="Top Langs" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?Azaelve=Azaelve&layout=compact&theme=radical" alt="Top Langs" width="48%" />
 </p>
 
 ---
@@ -45,7 +45,7 @@ Cocok digunakan sebagai tampilan utama halaman profil.
 ## 🏆 Trofi GitHub
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?azaelve=azaelve&theme=radical&no-frame=true&row=2&column=4" alt="Trophy" />
+  <img src="https://github-profile-trophy.vercel.app/?Azaelve=Azaelve&theme=radical&no-frame=true&row=2&column=4" alt="Trophy" />
 </p>
 
 ---
@@ -67,7 +67,7 @@ Cocok digunakan sebagai tampilan utama halaman profil.
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?azaelve=azaelve&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?Azaelve=Azaelve&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
   <br/>
   <i>“Kode yang baik adalah doa yang terprogram.” 🙏</i>
 </p>
