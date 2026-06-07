@@ -9,6 +9,9 @@ Cocok digunakan sebagai tampilan utama halaman profil.
 </p>
 
 ---
+###
+[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=Azaelve&data=followers,repositories,stars,commits&theme=nautilus)](https://github.com/V3lheiz)
+---
 
 ## 🌟 Tentang Saya
 
