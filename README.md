@@ -9,6 +9,11 @@ Cocok digunakan sebagai tampilan utama halaman profil.
 </p>
 
 ---
+
+![Profile]
+(https://raw.githubusercontent.com/Azaelve/Test-image-upload/refs/heads/main/20e3458e73a7982794e0ccb90afc2d7a%20(1).jpg)
+
+---
 ###
 [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=Azaelve&data=followers,repositories,stars,commits&theme=nautilus)](https://github.com/V3lheiz)
 ---
