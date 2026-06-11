@@ -10,8 +10,7 @@ Cocok digunakan sebagai tampilan utama halaman profil.
 
 ---
 
-[![Profile](https://raw.githubusercontent.com/Azaelve/Test-image-upload/refs/heads/main/20e3458e73a7982794e0ccb90afc2d7a%20(1).jpg)]
-(https://github.com/Azaelve)
+![Profile](https://raw.githubusercontent.com/Azaelve/Test-image-upload/refs/heads/main/20e3458e73a7982794e0ccb90afc2d7a%20(1).jpg)
 
 ---
 ###
