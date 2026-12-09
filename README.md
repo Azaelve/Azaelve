@@ -80,6 +80,16 @@ Cocok digunakan sebagai tampilan utama halaman profil.
 
 ---
 
+## 🏆 GitHub Trophy
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-trophies.devomb.com/?username=Azaelve&theme=radical&no-frame=true&row=2&column=4" alt="GitHub Trophy" />
+  </a>
+</p>
+
+---
+
 ## 📫 Hubungi Saya
 
 <p align="center">
