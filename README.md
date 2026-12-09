@@ -39,20 +39,12 @@ Cocok digunakan sebagai tampilan utama halaman profil.
 ## 📊 Statistik GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?Azaelve=Azaelve&show_icons=true&theme=radical" alt="GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Azaelve&show_icons=true&theme=radical" alt="GitHub Stats" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Azaelve&theme=radical" alt="GitHub Streak" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?Azaelve=Azaelve&layout=compact&theme=radical" alt="Top Langs" width="48%" />
-</p>
-
----
-
-## 🏆 Trofi GitHub
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?Azaelve=Azaelve&theme=radical&no-frame=true&row=2&column=4" alt="Trophy" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Azaelve&layout=compact&theme=radical" alt="Top Langs" width="48%" />
 </p>
 
 ---
@@ -74,28 +66,7 @@ Cocok digunakan sebagai tampilan utama halaman profil.
 ---
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Azaelve&theme=react-dark&hide_border=true" width="100%" alt="Contribution Graph" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?Azaelve=Azaelve&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-  <br/>
-  <i>“Kode yang baik adalah doa yang terprogram.” 🙏</i>
-</p>  </a>
-  <a href="https://instagram.com/zenly.alpha">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="mailto:zieroblank07@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?Azaelve=Azaelve&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Azaelve&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
   <br/>
   <i>“Kode yang baik adalah doa yang terprogram.” 🙏</i>
 </p>
