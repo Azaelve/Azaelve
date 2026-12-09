@@ -39,8 +39,6 @@ Cocok digunakan sebagai tampilan utama halaman profil.
   <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-</p>
-<p align="center">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
@@ -50,8 +48,6 @@ Cocok digunakan sebagai tampilan utama halaman profil.
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-</p>
-<p align="center">
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Windows%20Terminal-4D4D4D?style=for-the-badge" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge" />
@@ -60,8 +56,6 @@ Cocok digunakan sebagai tampilan utama halaman profil.
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailscale-242F3D?style=for-the-badge&logo=tailscale&logoColor=white" />
   <img src="https://img.shields.io/badge/Pterodactyl-10539C?style=for-the-badge&logo=pterodactyl&logoColor=white" />
-</p>
-<p align="center">
   <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
   <img src="https://img.shields.io/badge/Meta%20AI-0081FB?style=for-the-badge&logo=meta&logoColor=white" />
