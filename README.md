@@ -1,6 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="gambar/akari-ascii-dark.png">
-  <img src="gambar/akari-ascii-light.png" width="100%" alt="Gambar ASCII berwarna">
-</picture>
-
-[github.com/Azaelve](https://github.com/Azaelve) · [admin@Azaelve.cv](mailto:admin@azaelve.cv)
+<p align="center">
+  <img src="gambar/panel-atas.png" width="100%" align="top" alt="Gambar ASCII berwarna"><br>
+  <a href="https://github.com/Azaelve"><img src="gambar/panel-github.png" width="50%" align="top" alt="GitHub Azaelve"></a><a href="mailto:admin@azaelve.cv"><img src="gambar/panel-email.png" width="50%" align="top" alt="Email admin@Azaelve.cv"></a>
+</p>
